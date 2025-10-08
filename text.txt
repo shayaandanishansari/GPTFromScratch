@@ -1,0 +1,26 @@
+11.15
+ChatGPT is probabilistic
+Is a Language Model
+Completing the sequence
+
+Parsing
+parsed input.txt
+found what characters exist and sorted them
+// We are sorting just for consistent encoder
+// Didn't do all characters since computation heavy. Use <UNKNOWN> token when do not know and then we can measure how many unnknows there are and decide on acceptability
+
+
+Tokenising
+~ Tokenization: Building the Vocabulary and defining token rules
+~ Encoding: breaking the dataset into tokens.
+Every character is encoded with a index number since they were sorted,
+Have it both way
+And then tokenise the whole data
+Distribute into training and validation data sets
+
+Encoding
+Convert the text using the defined tokens into a tensor
+
+Split in Training and Validation Data
+
+
